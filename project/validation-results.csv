@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied raw CSV),Read 525 rows; remove 25 exact duplicates; accept 483; quarantine 17; reconcile to 525,Read 525; removed 25; accepted 483; quarantined 17; total reconciled 525,PASS,Observed row counts from retail-sales-raw.csv and generated output files
+T02,Missing or empty input,Cleaner rejects empty input with a clear error,Rejected as expected: Input dataset is empty.,PASS,Executed empty-data test; no output rows generated
+T03,Constraint violation (synthetic test row),Invalid date and missing unit_price are quarantined; no accepted row,Accepted 0; quarantined 1; reason: Invalid date; missing unit_price,PASS,"Synthetic test row SYN-TEST-001; isolated test only, not added to supplied dataset"
+T04,Clean output integrity,No duplicate order IDs; valid dates and prices; sales calculation correct,Unique order IDs=True; dates valid=True; prices present=True; calculation verified=True,PASS,Programmatic assertions against retail-sales-clean.csv
