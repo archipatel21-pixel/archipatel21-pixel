@@ -1,0 +1,1 @@
+Original CSV + data dictionary -> duplicate removal -> field/date validation -> label standardization -> row-level KPI calculations -> month/category/region aggregation -> validation -> workbook + findings report

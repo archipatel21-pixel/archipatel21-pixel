@@ -1,0 +1,10 @@
+quality_check,row_count,treatment
+Input rows,525,Supplied raw CSV records
+Exact duplicate rows removed,25,Kept first occurrence of each exact duplicate record
+Rows after exact deduplication,500,Unique records before quality filters
+Invalid/missing dates,10,Date could not be parsed; excluded from time-based analysis
+Missing unit_price,8,Required for net sales calculation; excluded
+Numeric/return-flag constraint violations,0,"Quantity must be > 0; prices/costs >= 0; returned in {0,1}"
+Missing key labels/ID,0,Required dimensions/identifier missing
+Rows excluded after deduplication,17,Union of quality filters; overlaps counted once
+Final valid rows,483,Rows included in analysis

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input / reconciliation,"Monthly net sales total equals cleaned-row net sales total (699,180.00)","Monthly sum = 699,180.00; cleaned-row sum = 699,180.00",PASS,Reconciliation: monthly aggregation sum compared with row-level net_sales_row sum.
+T02,Missing or empty input,Empty dataset returns 0 net sales and 0 monthly summary rows without division error,Net sales = 0.00; monthly summary rows = 0,PASS,Executed aggregation on an empty slice of the cleaned dataset.
+T03,Constraint violation,Rows with quantity <= 0 are rejected from analysis,Negative-quantity test row rejected = True,PASS,Injected quantity = -1; numeric constraint check identified the row.
