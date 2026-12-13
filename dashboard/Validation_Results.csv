@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input – all regions and months,"Net sales ₹753,460.00; 525 records","Net sales ₹753,460.00; 525 records",PASS,KPI_Reconciliation.xlsx > KPI Summary; Dashboard default view
+T02,"Filtered subset – North, January 2026","Net sales ₹20,550.00; 21 records","Net sales ₹20,550.00; 21 records",PASS,KPI_Reconciliation.xlsx > Filter Reconciliation; Dashboard filters
+T03,"No-data state – North, December 2099",0 records; ₹0.00 net sales; dashboard displays No data,0 records; ₹0.00 net sales; dashboard displays No data,PASS,KPI_Reconciliation.xlsx > Validation; Dashboard no-data state
+T04,Constraint violation – unsupported region value,Reject/ignore unsupported region; valid region list remains unchanged,"Region selector is populated only from source values: East, North, South, West",PASS,Dashboard region selector; README constraints
