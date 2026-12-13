@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: deduplicate exact rows and calculate financial KPIs,500 unique rows; 492 records with unit_price; revenue and gross profit calculated,500 unique rows; 492 records with unit_price; revenue = 774330.00; gross profit = 272784.48,PASS,Evidence: cleaned_retail_sales.csv; KPI_Dashboard.xlsx > KPI_Summary and Cleaned_Data.
+T02,Empty or missing input,Pipeline rejects empty input with a clear ValueError,Validation check raised ValueError: input dataset is empty,PASS,Evidence: validation_evidence.csv; reproduce with validate_input(pd.DataFrame()).
+T03,Constraint violation: negative unit_cost,Pipeline rejects a negative unit_cost value,Validation check raised ValueError: unit_cost must be non-negative,PASS,Evidence: validation_evidence.csv; reproduce with one test row having unit_cost = -1.

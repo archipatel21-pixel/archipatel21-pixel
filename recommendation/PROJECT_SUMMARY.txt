@@ -1,0 +1,20 @@
+PROJECT RESULT SUMMARY
+Task: Present quantified recommendations
+Dataset: Fictional retail sales practice dataset
+
+Observed:
+- Raw rows: 525
+- Exact duplicate rows removed: 25
+- Unique rows: 500
+- Financial KPI records (unit_price present): 492
+- Revenue: $774,330.00
+- Cost: $501,545.52
+- Gross profit: $272,784.48
+- Gross margin: 35.23%
+
+Top three illustrative scenarios:
+1. Return reduction: $5,339.08
+2. 1% cost reduction on non-returned sales: $4,651.12
+3. 2% Office price realization: $3,546.40
+
+Main deliverables: Decision_Memo.pdf, Decision_Memo.docx, Retail_Margin_Presentation.pptx, KPI_Dashboard.xlsx.

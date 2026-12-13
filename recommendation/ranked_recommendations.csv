@@ -1,0 +1,4 @@
+rank,recommendation,action,estimated_impact,assumptions
+1,Reduce avoidable returns,"Prevent 25% of returned transactions; use reason codes, packaging checks and product-page accuracy.",5339.077500000001,25% of returned transaction gross profit is assumed recoverable; no additional implementation cost included.
+2,Lower variable purchase / fulfilment cost,Reduce unit cost by 1% on non-returned sales through supplier review and waste control.,4651.1183,A 1% reduction is applied to cost on non-returned transactions; volumes and selling prices stay constant.
+3,Improve Office category price realization,"Test a 2% price uplift on non-returned Office category sales, with volume monitoring.",3546.4,A 2% uplift is applied to Office non-returned revenue; assumes no volume loss and unchanged unit cost.
